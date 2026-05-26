@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programme Hebdomadaire Sport</title>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ─── HEADER ─── -->
+<header>
+  <div class="logo">💪 <span>TRAINING</span> WEEK</div>
+  <nav>
+    <a href="#mercredi">Mercredi</a>
+    <a href="#vendredi">Vendredi</a>
+    <a href="#samedi">Samedi</a>
+    <a href="#dimanche">Dimanche</a>
+  </nav>
+</header>
+
+<!-- ─── HERO ─── -->
+<section class="hero">
+  <p class="hero-label">Programme hebdomadaire</p>
+  <h1>ENTRAINEMENT<br>DE SPORT <em>PERSONNEL</em></h1>
+  <p class="hero-sub">4 séances par semaine — force, endurance, haut et bas du corps. Chaque séance salle démarre par 2000m de rameur.</p>
+  <div class="stats-row">
+    <div class="stat"><span class="stat-num">4</span><span class="stat-label">Séances / semaine</span></div>
+    <div class="stat"><span class="stat-num">2000m</span><span class="stat-label">Rameur échauffement</span></div>
+    <div class="stat"><span class="stat-num">~4</span><span class="stat-label">Volume total</span></div>
+  </div>
+</section>
+
+<!-- ─── WEEK STRIP ─── -->
+<div class="week-strip">
+  <a class="day-pill" href="#mercredi"><span class="day-icon">🏋️</span><span class="day-name">Mercredi</span><span class="day-type">Full Body</span></a>
+  <a class="day-pill" href="#vendredi"><span class="day-icon">🏃</span><span class="day-name">Vendredi</span><span class="day-type">Course</span></a>
+  <a class="day-pill" href="#samedi"><span class="day-icon">💪</span><span class="day-name">Samedi</span><span class="day-type">Haut du corps</span></a>
+  <a class="day-pill" href="#dimanche"><span class="day-icon">🦵</span><span class="day-name">Dimanche</span><span class="day-type">Bas du corps</span></a>
+</div>
+
+<!-- ─── MAIN ─── -->
+<main>
+
+  <!-- MERCREDI -->
+  <section class="session" id="mercredi">
+    <div class="session-header">
+      <div class="session-title-group">
+        <p class="session-day">Mercredi</p>
+        <h2 class="session-title">Full Body</h2>
+      </div>
+      <span class="session-badge badge-force">Force + Volume</span>
+    </div>
+    <div class="warmup-bar">
+      🚣 <strong>Échauffement :</strong> 2000m de rameur (~8–10 min) — cardio full body avant les séries.
+    </div>
+    <div class="exercise-grid">
+
+      <div class="exercise-card">
+        <div class="exercise-img-wrap" onclick="openLightbox('images/mercredi/squat.png', 'Squat')">
+          <img src="images/mercredi/squat.png" alt="Squat" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=800&q=85'">
+        </div>
+        <div class="exercise-body">
+          <p class="exercise-name">Squat</p>
+          <div class="exercise-meta">
+            <span class="tag tag-accent">4 × 12</span>
+            <span class="tag tag-rest">2 min repos</span>
+            <span class="tag">Barre ou gobelet</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise-card">
+        <div class="exercise-img-wrap" onclick="openLightbox('images/mercredi/developpe-couche.png', 'Développé couché')">
+          <img src="images/mercredi/developpe-couche.png" alt="Développé couché" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800&q=85'">
+        </div>
+        <div class="exercise-body">
+          <p class="exercise-name">Développé couché</p>
+          <div class="exercise-meta">
+            <span class="tag tag-accent">4 × 12</span>
+            <span class="tag tag-rest">2 min repos</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise-card">
+        <div class="exercise-img-wrap" onclick="openLightbox('images/mercredi/tirage-horizontal.png', 'Tirage horizontal')">
+          <img src="images/mercredi/tirage-horizontal.png" alt="Tirage horizontal" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1603287681836-b174ce5074c2?w=800&q=85'">
+        </div>
+        <div class="exercise-body">
+          <p class="exercise-name">Tirage horizontal</p>
+          <div class="exercise-meta">
+            <span class="tag tag-accent">4 × 10</span>
+            <span class="tag tag-rest">2 min repos</span>
+            <span class="tag">Câble / machine</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise-card">
+        <div class="exercise-img-wrap" onclick="openLightbox('images/mercredi/fentes-marchees.png', 'Fentes marchées')">
+          <img src="images/mercredi/fentes-marchees.png" alt="Fentes marchées" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1434682881908-b43d0467b798?w=800&q=85'">
+        </div>
+        <div class="exercise-body">
+          <p class="exercise-name">Fentes marchées</p>
+          <div class="exercise-meta">
+            <span class="tag tag-accent">3 × 12</span>
+            <span class="tag tag-rest">1m30 repos</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise-card">
+        <div class="exercise-img-wrap" onclick="openLightbox('images/mercredi/gainage-planche.png', 'Gainage — Planche')">
+          <img src="images/mercredi/gainage-planche.png" alt="Gainage planche" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=85'">
+        </div>
+        <div class="exercise-body">
+          <p class="exercise-name">Gainage — Planche</p>
+          <div class="exercise-meta">
+            <span class="tag tag-accent">3 × 45 sec</span>
+            <span class="tag tag-rest">1 min repos</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- VENDREDI -->
+  <section class="session" id="vendredi">
+    <div class="session-header">
+      <div class="session-title-group">
+        <p class="session-day">Vendredi</p>
+        <h2 class="session-title">Course à pied</h2>
+      </div>
+      <span class="session-badge badge-cardio">Endurance fondamentale</span>
+    </div>
+    <div class="run-card">
+      <img class="run-hero" src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?w=900&q=80" alt="Course à pied" loading="lazy">
+      <div class="run-body">
+        <p style="color:var(--muted); font-size:0.9rem; margin-bottom:0.25rem;">Séance libre — pas de salle</p>
+        <p style="font-family:'Barlow Condensed',sans-serif; font-size:1.6rem; font-weight:800; text-transform:uppercase;">Programme de course</p>
+        <div class="run-steps">
+          <div class="run-step">
+            <span class="run-step-num">1</span>
+            <span class="run-step-text"><strong>Échauffement 5 min</strong> — marche rapide</span>
+          </div>
+          <div class="run-step">
+            <span class="run-step-num">2</span>
+            <span class="run-step-text"><strong>30–40 min de course</strong> — endurance fondamentale (rythme où tu peux parler)</span>
+          </div>
+          <div class="run-step">
+            <span class="run-step-num">3</span>
+            <span class="run-step-text"><strong>Retour au calme 5 min</strong> — marche + étirements</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAMEDI -->
+  <section class="session" id="samedi">
+    <div class="session-header">
+      <div class="session-title-group">
+        <p class="session-day">Samedi</p>
+        <h2 class="session-title">Haut du corps</h2>
+      </div>
+      <span class="session-badge badge-push-pull">Push / Pull</span>
+    </div>
+    <div class="warmup-bar">
+      🚣 <strong>Échauffement :</strong> 2000m de rameur (~8–10 min) — cardio full body avant les séries.
+    </div>
+    <div class="exercise-grid">
+
+      <div class="exercise-card">
+        <div class="exercise-img-wrap" onclick="openLightbox('images/samedi/developpe-epaules.png', 'Développé épaules')">
+          <img src="images/samedi/developpe-epaules.png" alt="Développé épaules" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800&q=85'">
+        </div>
+        <div class="exercise-body">
+          <p class="exercise-name">Développé épaules</p>
+          <div class="exercise-meta">
+            <span class="tag tag-accent">3 × 12</span>
+            <span class="tag tag-rest">2 min repos</span>
+            <span class="tag">Haltères / barre</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise-card">
+        <div class="exercise-img-wrap" onclick="openLightbox('images/samedi/tractions.png', 'Tractions / Tirage poulie haute')">
+          <img src="images/samedi/tractions.png" alt="Tractions" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1598971639058-fab3c3109a73?w=800&q=85'">
+        </div>
+        <div class="exercise-body">
+          <p class="exercise-name">Tractions / Tirage poulie haute</p>
+          <div class="exercise-meta">
+            <span class="tag tag-accent">4 × 8–10</span>
+            <span class="tag tag-rest">2 min repos</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise-card">
+        <div class="exercise-img-wrap" onclick="openLightbox('images/samedi/ecarte-pectoraux.png', 'Écarté pectoraux')">
+          <img src="images/samedi/ecarte-pectoraux.png" alt="Écarté pectoraux" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=800&q=85'">
+        </div>
+        <div class="exercise-body">
+          <p class="exercise-name">Écarté pectoraux</p>
+          <div class="exercise-meta">
+            <span class="tag tag-accent">3 × 12</span>
+            <span class="tag tag-rest">1m30 repos</span>
+            <span class="tag">Câble / haltères</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise-card">
+        <div class="exercise-img-wrap" onclick="openLightbox('images/samedi/curl-biceps.png', 'Curl biceps')">
+          <img src="images/samedi/curl-biceps.png" alt="Curl biceps" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1559674468-1c1e23f1c600?w=800&q=85'">
+        </div>
+        <div class="exercise-body">
+          <p class="exercise-name">Curl biceps</p>
+          <div class="exercise-meta">
+            <span class="tag tag-accent">3 × 12</span>
+            <span class="tag tag-rest">1m30 repos</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise-card">
+        <div class="exercise-img-wrap" onclick="openLightbox('images/samedi/extension-triceps.png', 'Extension triceps poulie')">
+          <img src="images/samedi/extension-triceps.png" alt="Extension triceps poulie" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1616803689943-5601631c7fec?w=800&q=85'">
+        </div>
+        <div class="exercise-body">
+          <p class="exercise-name">Extension triceps poulie</p>
+          <div class="exercise-meta">
+            <span class="tag tag-accent">3 × 12</span>
+            <span class="tag tag-rest">1m30 repos</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise-card">
+        <div class="exercise-img-wrap" onclick="openLightbox('images/samedi/elevations-laterales.png', 'Élévations latérales')">
+          <img src="images/samedi/elevations-laterales.png" alt="Élévations latérales" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?w=800&q=85'">
+        </div>
+        <div class="exercise-body">
+          <p class="exercise-name">Élévations latérales</p>
+          <div class="exercise-meta">
+            <span class="tag tag-accent">3 × 15</span>
+            <span class="tag tag-rest">1 min repos</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DIMANCHE -->
+  <section class="session" id="dimanche">
+    <div class="session-header">
+      <div class="session-title-group">
+        <p class="session-day">Dimanche</p>
+        <h2 class="session-title">Bas du corps</h2>
+      </div>
+      <span class="session-badge badge-lower">Jambes + Cardio</span>
+    </div>
+    <div class="warmup-bar">
+      🚣 <strong>Échauffement :</strong> 2000m de rameur (~8–10 min) — cardio full body avant les séries.
+    </div>
+    <div class="exercise-grid">
+
+      <div class="exercise-card">
+        <div class="exercise-img-wrap" onclick="openLightbox('images/dimanche/leg-press.png', 'Leg press')">
+          <img src="images/dimanche/leg-press.png" alt="Leg press" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1532029837206-abbe2b7620e3?w=800&q=85'">
+        </div>
+        <div class="exercise-body">
+          <p class="exercise-name">Leg press</p>
+          <div class="exercise-meta">
+            <span class="tag tag-accent">4 × 12</span>
+            <span class="tag tag-rest">2 min repos</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise-card">
+        <div class="exercise-img-wrap" onclick="openLightbox('images/dimanche/romanian-deadlift.png', 'Romanian Deadlift')">
+          <img src="images/dimanche/romanian-deadlift.png" alt="Romanian deadlift" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1517344884509-a0c97ec11bcc?w=800&q=85'">
+        </div>
+        <div class="exercise-body">
+          <p class="exercise-name">Romanian Deadlift</p>
+          <div class="exercise-meta">
+            <span class="tag tag-accent">4 × 10</span>
+            <span class="tag tag-rest">2 min repos</span>
+            <span class="tag">Ischio-jambiers</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise-card">
+        <div class="exercise-img-wrap" onclick="openLightbox('images/dimanche/fentes-bulgares.png', 'Fentes bulgares')">
+          <img src="images/dimanche/fentes-bulgares.png" alt="Fentes bulgares" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1434682881908-b43d0467b798?w=800&q=85'">
+        </div>
+        <div class="exercise-body">
+          <p class="exercise-name">Fentes bulgares</p>
+          <div class="exercise-meta">
+            <span class="tag tag-accent">3 × 10 / jambe</span>
+            <span class="tag tag-rest">2 min repos</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise-card">
+        <div class="exercise-img-wrap" onclick="openLightbox('images/dimanche/leg-curl.png', 'Leg curl machine')">
+          <img src="images/dimanche/leg-curl.png" alt="Leg curl machine" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=85'">
+        </div>
+        <div class="exercise-body">
+          <p class="exercise-name">Leg curl machine</p>
+          <div class="exercise-meta">
+            <span class="tag tag-accent">3 × 12</span>
+            <span class="tag tag-rest">1m30 repos</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise-card">
+        <div class="exercise-img-wrap" onclick="openLightbox('images/dimanche/mollets-debout.png', 'Mollets debout')">
+          <img src="images/dimanche/mollets-debout.png" alt="Mollets debout" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&q=85'">
+        </div>
+        <div class="exercise-body">
+          <p class="exercise-name">Mollets debout</p>
+          <div class="exercise-meta">
+            <span class="tag tag-accent">4 × 15</span>
+            <span class="tag tag-rest">1 min repos</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise-card">
+        <div class="exercise-img-wrap" onclick="openLightbox('images/dimanche/abdos.png', 'Abdos — Crunchs + Relevés de jambes')">
+          <img src="images/dimanche/abdos.png" alt="Abdos" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=85'">
+        </div>
+        <div class="exercise-body">
+          <p class="exercise-name">Abdos — Crunchs + Relevés de jambes</p>
+          <div class="exercise-meta">
+            <span class="tag tag-accent">3 × 15</span>
+            <span class="tag tag-rest">1 min repos</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  Programme hebdomadaire · 4 séances · Mise à jour 2025
+</footer>
+
+<!-- ─── LIGHTBOX ─── -->
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Agrandissement photo" onclick="closeLightbox(event)">
+  <button id="lightbox-close" onclick="closeLightbox()" aria-label="Fermer">✕</button>
+  <img id="lightbox-img" src="" alt="">
+  <div id="lightbox-caption"></div>
+</div>
+
+<script>
+  /* ── Lightbox ── */
+  function openLightbox(src, caption) {
+    const lb  = document.getElementById('lightbox');
+    const img = document.getElementById('lightbox-img');
+    const cap = document.getElementById('lightbox-caption');
+    img.src = src;
+    img.alt = caption;
+    cap.textContent = caption;
+    lb.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLightbox(e) {
+    if (e && e.target !== document.getElementById('lightbox') && e.target !== document.getElementById('lightbox-close')) return;
+    document.getElementById('lightbox').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      document.getElementById('lightbox').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+  });
+
+  /* ── Active nav highlight on scroll ── */
+  const navLinks  = document.querySelectorAll('nav a, .day-pill');
+  const sections  = document.querySelectorAll('.session');
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const id = e.target.id;
+        navLinks.forEach(l => {
+          l.classList.toggle('active', l.getAttribute('href') === '#' + id);
+        });
+      }
+    });
+  }, { threshold: 0.3 });
+
+  sections.forEach(s => observer.observe(s));
+</script>
+</body>
+</html>
